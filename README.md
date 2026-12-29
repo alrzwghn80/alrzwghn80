@@ -41,10 +41,10 @@ Watches public X accounts and sends a Telegram alert when a new post matches a k
 
 ## Tools
 
-**Backend:** Python, Django, Django REST Framework, PHP, Laravel
-**Frontend:** HTML, CSS, JavaScript, GSAP, Vite
-**Data:** PostgreSQL, SQLite, Redis
-**Automation:** Selenium, Telegram Bot API, Google Sheets API
+- **Backend:** Python, Django, Django REST Framework, PHP, Laravel
+- **Frontend:** HTML, CSS, JavaScript, GSAP, Vite
+- **Data:** PostgreSQL, SQLite, Redis
+- **Automation:** Selenium, Telegram Bot API, Google Sheets API
 
 ## Languages
 
