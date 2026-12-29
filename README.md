@@ -4,6 +4,8 @@ Python and Django developer from Isfahan, Iran. I build web applications, automa
 
 Computer science student at Payame Noor University · Part-time software developer at Faraz Honar · Freelancer
 
+**Portfolio with live demos: [alrzwghn80.github.io](https://alrzwghn80.github.io)**
+
 ## Selected projects
 
 Most of these belong to clients or my employer, so the code is private. I'm happy to talk through how they work.
@@ -12,9 +14,8 @@ Most of these belong to clients or my employer, so the code is private. I'm happ
 A Telegram-controlled bot that reads prices from Google Sheets and manages them on Digikala, SnappShop, TapsiShop, Basalam and WooCommerce.
 
 - One shared interface for all stores, so a new store is a new module and the rest stays unchanged
-- Limits how much a price may rise in a single update
 - Handles API limits and resumes after interruptions
-- 900+ automated tests
+- 1,000+ automated tests
 
 `Python` `Telegram API` `Google Sheets API` `SQLite` `pytest`
 
